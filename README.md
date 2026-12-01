@@ -4,7 +4,7 @@
 
 # SwiftService
 
-SwiftService is an open-source field service management app for Frappe and ERPNext.
+SwiftService Job Management On-Call is an open-source field service management app for Frappe and ERPNext.
 It helps service teams run the full service lifecycle from complaint registration to engineer dispatch, on-site resolution, parts management, billing, and closure.
 
 Designed for fast-moving service operations, SwiftService combines a Frappe backend with a dedicated Vue + `frappe-ui` frontend, optimized for both office users and field engineers.
